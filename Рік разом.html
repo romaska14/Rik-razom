@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Наші спогади ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      overflow: hidden;
+    }
+    .section {
+      height: 100vh;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      transition: transform 1s ease-in-out;
+    }
+    .gallery {
+  display: flex;
+  justify-content: center; 
+  gap: 15px;              
+  margin-top: 20px;
+  flex-wrap: wrap;       
+}
+
+.gallery img {
+  width: 200px;           
+  border-radius: 15px;     
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2); 
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05); 
+}
+
+    .section h1 {
+      font-size: 2.5em;
+      color: #ff4d6d;
+    }
+    .section p {
+      font-size: 1.2em;
+      max-width: 600px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #ff4d6d;
+      color: white;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #e33e5c;
+    }
+  </style>
+</head>
+<body>
+  <div id="sections">
+    <div class="section" style="background: #fff0f5;">
+      <h1>Привіт, кицюня ❤️</h1>
+      <p>Я робив це доки ти спала (я сам хочу спати жостко, але тебе без подарунка я не залишу), подарунок звичайно не в реальному житі, але я подумав що такий подарунок також не погано, я надіюсь ти оціниш те що я зроибв для тебе, я зробив цей сайт для того щоб ти могла пригадати моменти які ми прожили разом, можливо трішки сплакнути, можливо згадати що зімною не лише погані моменти, йди далі на сторінки, я люблю тебе кицюнь дуже сильно<3👇</p>
+      <button onclick="nextSection()">Спогади ➡️</button>
+    </div>
+    <div class="section" style="background: #ffe4e1;">
+  <h1>🌸 Осінь 21.09.24</h1>
+  <p>В цей день ми вперше списались і я дуже радий що ми тоді списали, в цей день при дізнались про існування друг друга, я завжди буду пам'ятати цей день як найкращий день в моєму житі</p>
+
+  <div class="gallery">
+    <img src="Screenshot_2025_09_20_22_45_12_546_org_telegram_messenger_edit.jpg" alt="Фото 1" />
+  </div>
+
+  <button onclick="nextSection()">Далі ➡️</button>
+</div>
+
+    <div class="section" style="background: #f0fff0;">
+      <h1>Осінь 24.10.24</h1>
+      <p>Ну цю дату ти знаєш, ми почались зустрічатись, гарна дата всетаки, я почав тебе кохати, але не знав як сказать тобі і запропонувати, а тут в тт казали що в цей день гарна дата, а я думаю, а хулі нє, тому вирішив тобі запропонувати, я боювся звичайно, але запропонував і ніразу не пожалкував, бо ти в мене найкраща дівчина </p>
+      
+        <div class="gallery">
+    <img src="24.10.24.jpg" alt="Фото 1" />
+  </div>
+      
+  <button onclick="nextSection()">Наступний ➡️</button>
+</div>
+  
+    <div class="section" style="background: #f5f5dc;">
+      <h1>Осінь 24.11.24</h1>
+      <p>В нас якийсь прикол на 24 все робити, короче цей день особливий тим що ти познайомилась з моєю мамою (а ще в цей день ми лизались)</p>
+      <div class="gallery">
+    <img src="24.11.24.jpg" alt="Фото 1" />
+  </div>
+  
+  <button onclick="nextSection()">До зими ➡️</button>
+</div>
+    
+    <div class="section" style="background: #ffe4e1;">
+      <h1>Зима 17.12.24</h1>
+      <p>В цей день, ми вперше зробили багато совмісних фото, а ще в цей день ти мене обцілувала, ААА ще це останій день як ми гуляли перед тим як я поїхав до папи, я не знаю, але для мене імено це день запам'ятався сильніше всіх (можоливо якийсь ще був день який запам'ятався, але я не пам'ятаю, бо соний)</p>
+    <div class="gallery">
+    <img src="17.12.24.jpg" alt="Фото 1" />
+    </div>
+    
+    <button onclick="nextSection()">До нового року ➡️</button>
+</div>
+
+    <div class="section" style="background: #ffe4e1;">
+      <h1>Зима 01.01.25</h1>
+      <p>МИ ЗУСТРІЛИ НОВИЙ РІК РАЗОМ, я так люблю тебе) </p>
+    <div class="gallery">
+    <img src="01.01.25.jpg" alt="Фото 1" />
+    </div>
+    
+    <button onclick="nextSection()">Далі ➡️</button>
+</div>
+    
+    <div class="section" style="background: #ffe4e1;">
+      <h1>Зима 05.01.25</h1>
+      <p>Це ми в на наступний день після того як я приїхав пішли гулять) цей час що мене не було в Україні, для нас були важкими, бо ми до того часу, не були так далеко і так довго без друг друга, було тяжко, але ми справились, бо ми сильна пара, ми завжди будемо разом, щоб в нас не було</p>
+    <div class="gallery">
+    <img src="05.01.25.jpg" alt="Фото 1" />
+    </div>
+    
+    <button onclick="nextSection()">Далі ➡️</button>
+</div>
+    
+    <div class="section" style="background: #ffe4e1;">
+      <h1>Зима 14.02.25</h1>
+      <p>День закоханих, мені все ще стидно, що я не зробив тобі подарунок цей день, вибач мене будь ласка( я люблю тебе тому я тобі всеодно зробив подарунок, який не який але зробив</p>
+    <div class="gallery">
+    <img src="14.02.25.jpg" alt="Фото 1" />
+    </div>
+    
+    <button onclick="nextSection()">Далі ➡️</button>
+</div>
+    
+    <div class="section" style="background: #ffe4e1;">
+      <h1>Весна 08.03.25</h1>
+      <p>О...О..О... а це ми зняли тренд, щей той про який я мріяв))</p>
+    <div class="gallery">
+    <video src="08.03.25.mp4" autoplay muted loop width="400"></video>
+    </div>
+    
+    <button onclick="nextSection()">Далі ➡️</button>
+</div>
+    
+    <div class="section" style="background: #ffe4e1;">
+      <h1>Весна.03.25</h1>
+      <p>Ой а це в моєї красуні було день народження, тут нічого не скажу, лише скажу що ти тепер на рік ближче до смерті)))</p>
+    <div class="gallery">
+    <img src="24.03.25.jpg" alt="Фото 1" />
+    </div>
+    
+    <button onclick="nextSection()">Далі ➡️</button>
+</div>
+    
+    <div class="section" style="background: #ffe4e1;">
+      <h1>Весна.04.25</h1>
+      <p>Все як завжди це тренд, я довгенько тебе просив її, спочатку репостами начебто натякав, але в ітогі прямо тобі написав попросив, головне що скинула, вона доречі ще досі стоїть в мене, ото як поставила, то я так і не убрав, навіть в тг стоїть</p>
+    <div class="gallery">
+    <img src="тренд.jpg" alt="Фото 1" />
+    </div>
+    
+    <button onclick="nextSection()">Далі ➡️</button>
+</div>
+    
+    <div class="section" style="background: #ffe4e1;">
+      <h1>Весна 02.05.25-04.05.25</h1>
+      <p>Ой ми скільки фоточок за травень зробили. Чекай, а друге фото ти побачиш в житі, я тобі фокус покажуф, ми тут такі щасливі і милі, не можу налюбуватись які ми уті путі</p>
+    <div class="gallery">
+    <img src="02.05.25.jpg" alt="Фото 1" />
+    <img src="03.05.25.jpg" alt="Фото 2" />
+    <img src="04.05.25.jpg" alt="Фото 3" />
+    </div>
+    
+    <button onclick="nextSection()">Далі ➡️</button>
+</div>
+   
+    <div class="section" style="background: #ffe4e1;">
+      <h1>Літо 04.06.25</h1>
+      <p>Ми так класно почали літо, якщо ти пам'ятаєш що в нас було 1 червня, то почали ми літо дуже навіть прекрасно, але за той день немає фоточок, але найшов всеодно класні фоточки</p>
+    <div class="gallery">
+    <img src="04.05.25.jpg" alt="Фото 1" />
+    <img src="04.06.2025.jpg" alt="Фото 1" />
+    </div>
+    
+    <button onclick="nextSection()">Далі ➡️</button>
+</div>
+    
+    <div class="section" style="background: #ffe4e1;">
+      <h1>Літо 00.06.25</h1>
+      <p>Мені червень багато чим запам'ятався, доки дивився що можна убло б вибрать, згадував як ми гуляли і нам було добре в двох, ми сміялись, злились, але всеодно були разом</p>
+    <div class="gallery">
+    <img src="26.06.25.jpg" alt="Фото 1" />
+    </div>
+    
+    <button onclick="nextSection()">Далі ➡️</button>
+</div>
+    
+    <div class="section" style="background: #ffe4e1;">
+      <h1>Літо</h1>
+      <p>Я вже не знаю що писати, а ще я не знайшов фоток за липень тому будуть просто рандомні наші фотки, багато наших фоточок</p>
+    <div class="gallery">
+    <img src="IMG_20250921_022334_041.jpg" alt="Фото 1" />
+    <img src="IMG_20250921_022334_507.jpg" alt="Фото 2" />
+    <img src="IMG_20250921_022334_514.jpg" alt="Фото 3" />
+    <img src="IMG_20250921_022334_687.jpg" alt="Фото 4" />
+    <img src="IMG_20250921_022334_808.jpg" alt="Фото 5" />
+    <img src="IMG_20250921_022334_896.jpg" alt="Фото 6" />
+    <img src="IMG_20250921_022335_118.jpg" alt="Фото 7" />
+    <img src="IMG_20250921_022335_127.jpg" alt="Фото 8" />
+    <img src="IMG_20250921_022335_170.jpg" alt="Фото 9" />
+    </div>
+    
+    <button onclick="nextSection()">Далі ➡️</button>
+</div>
+
+    <div class="section" style="background: #ffe4e1;">
+      <h1>Осінь 01.09.25</h1>
+      <p>Почався навчальний рік, ми почали меннше бачитись, ми починвємо силніше скучати за дург другом, але недивлячись ні на що, ми всеодно будемо любити і ходити гулять, як би нам це потім боком не вилазило</p>
+    <div class="gallery">
+    <img src="-5357398229592964735_121.jpg" alt="Фото 1" />
+    </div>
+    
+    <button onclick="nextSection()">Фінал➡️</button>
+</div>
+    
+    <div class="section" style="background: #fff;">
+      <h1>Дорога моя дяна</h1>
+      <p>По-перше що я хочу сказать, це те що я хочу спать, по-друге дяна за цей я зрозумів тебе, зрозумів твій характер, за цей рік зрозуміла ти мене і мій характер, я дуже вдячний тобі що ти весь рік була поряд зімною, не дивлячись нінащо, не дивлячись на обіди,сори,ігнори, я тебе люблю дуже сильно, я дуже сильно прив'язався до тебе, я не знаю хто я без тебе, ми завжди будемо разом і це не обговорюється, я завжди радію коли думаю що ти в мене є, ти правда найкраща людина, яка зявилась в моєму житі, вибач мене будь ласка за все погане зроблене в твою сторону від мене, ти не заслужила поганого ставлення до себе і  тобі це докажу якщо ти не віриш, ти прекрасна дівчина, яку я дуже сильно люблю і буду любити дуже сильно до кінця світу, мені важко щось тобі говорить на сону голову, тому можлиіо щось більше напишу коли проснусь, дякую велике що ти в мене є, я тебе люблю дуже сильно❤️</p>
+    </div>
+  </div>
+  <script>
+    let current = 0;
+    const sections = document.querySelectorAll('.section');
+
+    function nextSection() {
+      if (current < sections.length - 1) {
+        current++;
+        sections.forEach((sec, i) => {
+          sec.style.transform = `translateY(-${100 * current}vh)`;
+        });
+      }
+    }
+  </script>
+</body>
+</html>
